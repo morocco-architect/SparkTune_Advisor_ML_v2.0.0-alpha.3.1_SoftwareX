@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the archived release and associated paper."
+title: "SparkTune Advisor ML"
+type: software
+version: "2.0.0-alpha.3.1"
+date-released: "2026-08-11"
+license: MIT
+authors:
+  - family-names: ICHAHANE
+    given-names: Moulay Youssef
+    email: ichahane.m@ucd.ac.ma
+  - family-names: Hanine
+    given-names: Mohamed
+  - family-names: Azzehizi
+    given-names: Younes
+  - family-names: Mataich
+    given-names: Walid
+  - family-names: Khalloufi
+    given-names: Mehdi
+repository-code: "https://github.com/azzehy/sparktune-advisor"
